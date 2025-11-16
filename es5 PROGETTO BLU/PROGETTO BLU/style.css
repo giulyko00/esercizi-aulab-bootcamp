@@ -1,0 +1,39 @@
+* {color: #1566C0;
+    font-family: 'Roboto';
+    font-size: small;
+}
+
+.masthead1 {
+    background-image: linear-gradient(#000000, #9198e500), url(./media/header.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: cover;
+    height: 95vh;
+}
+
+.masthead2 {
+    background-image: url(./media/wave2.svg), url(./media/wave1.svg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+    height: 95vh;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Righteous';
+}
+
+h1, h5 {
+    color: white;
+}
+
+h1 {
+    font-size: larger;
+}
+
+.btn {
+    border-radius: 0%;
+    background-color:#FFC009;
+    color:black;
+    width: 15vh;
+}

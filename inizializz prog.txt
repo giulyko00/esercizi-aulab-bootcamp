@@ -1,0 +1,18 @@
+	composer global require laravel/installer 
+	laravel new example-app
+
+	winpty mysql -u root -p
+	create database <nome>
+.env configurazione DB
+	npm install bootstrap
+	composer require livewire/livewire
+@vite
+import css e js
+	php artisan make:controller <nome>
+	php artisan make:model <nome> -mcr
+	composer require laravel/fortify
+	php artisan vendor:publish --prov....................
+fortify.php
+RouteServiceProvider.php
+	php artisan migrate
+	php artisan make:livewire <nome>

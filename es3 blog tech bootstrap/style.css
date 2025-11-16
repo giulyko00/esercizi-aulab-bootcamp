@@ -1,0 +1,60 @@
+body {
+    height: 1000px;
+}
+
+#news {
+    color: #63666A;
+}
+
+#TDnav {
+    background-color: #005758;
+}
+
+#TDnav .nav-link {
+    color: white;
+}
+#TDnav .nav-link:hover {
+    color: rgb(0, 208, 255);
+}
+
+.masthead {
+    background-image: url(https://www.tdblog.it/wp-content/uploads/2002/07/HP_ScanJet_Pro_3600_F1_HBD_2-1536x655.jpg);
+    height: 500px;
+}
+
+.short-white { 
+    width: 50px;
+    border-top: solid 3px #ffffff;
+    opacity: 1;
+}
+
+.btn {
+    border-radius: 0%;
+}
+
+.bg-scivolo {
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#inevidenza1 {
+    background-image: url(https://www.tdblog.it/wp-content/uploads/2022/09/HP_LaserJet_Tank_MFP_2604dw_Hot_Spot_Without_Text.jpg);
+    height: 100px;
+}
+#inevidenza2 {
+    background-image: url(https://www.tdblog.it/wp-content/uploads/2022/10/hero-banner_500.jpg);
+    height: 100px;
+}
+#inevidenza3 {
+    background-image: url(https://www.tdblog.it/wp-content/uploads/2022/10/AdobeStock_226212062-1536x864.jpeg);
+    height: 100px;
+}
+#inevidenza4 {
+    background-image: url(https://www.tdblog.it/wp-content/uploads/2022/10/search-find-view-information-data-graphic-symbol-icon-1536x1025.jpg);
+    height: 100px;
+}
+#inevidenza5 {
+    background-image: url(https://www.tdblog.it/wp-content/uploads/2022/09/998-21795996IT_Solution_Provider_KV_A-1536x817.jpg);
+    height: 100px;
+}
